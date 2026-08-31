@@ -1,0 +1,26 @@
+[functions.dev-create-registration]
+verify_jwt = false
+
+[functions.dev-upload-registration-file]
+verify_jwt = false
+
+[functions.dev-ocr-cnic]
+verify_jwt = false
+
+[functions.dev-update-identity]
+verify_jwt = false
+
+[functions.dev-complete-registration]
+verify_jwt = false
+
+[functions.dev-verify-face]
+verify_jwt = false
+
+[functions.dev-login-password]
+verify_jwt = false
+
+[functions.dev-login-face]
+verify_jwt = false
+
+[functions.ocr-cnic]
+verify_jwt = true
